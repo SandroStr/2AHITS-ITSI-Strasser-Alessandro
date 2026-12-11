@@ -44,7 +44,7 @@ echo "⬇️  Hole neueste Version ..."
 git pull --quiet --rebase --autostash
 
 # ---------- 2. Bericht von heute anlegen ----------
-datum=$(date +"%Y-%m-%d")
+datum=$(date +"%Y%m%d")
 datei="$ORDNER/$datum.md"
 mkdir -p "$ORDNER"
 
