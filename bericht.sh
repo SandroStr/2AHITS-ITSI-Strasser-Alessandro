@@ -104,7 +104,7 @@ done | sort | while read -r d f; do
     for ziel in "$LINKDATEI" "$STARTSEITE"; do
         grep -qF "$link" "$ziel" || echo "$zeile" >> "$ziel"
     done
-    echo "🔗 Eingetragen: $link"
+    echo "Eingetragen: $link"
 done
 
 # ---------- 4. Commit + Push ----------
@@ -114,7 +114,7 @@ if git diff --cached --quiet; then
 else
     git commit --quiet -m "Bericht $datum"
     git push --quiet
-    echo "⬆️  Gepusht."
+    echo "Gepusht."
 fi
 
 # ---------- 5. Links anzeigen ----------
