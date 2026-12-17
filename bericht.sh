@@ -40,7 +40,7 @@ fi
 seite="https://${user,,}.github.io/$repo"
 
 # ---------- 1. Pull ----------
-echo "⬇️  Hole neueste Version ..."
+echo "Hole neueste Version ..."
 git pull --quiet --rebase --autostash
 
 # ---------- 2. Bericht von heute anlegen ----------
@@ -51,7 +51,7 @@ mkdir -p "$ORDNER"
 if (( NUR_LINKS )); then
     :
 elif [[ -f "$datei" ]]; then
-    echo "📄 $datei gibt's schon, lass ich so."
+    echo "$datei gibt's schon, lass ich so."
 else
     titel=${1:-}
     quelle=${2:-}
@@ -74,7 +74,7 @@ else
 ### 1.
 
 EOF
-    echo "✅ $datei angelegt."
+    echo "$datei angelegt."
     if command -v code >/dev/null; then code "$datei" || true; fi
 fi
 
